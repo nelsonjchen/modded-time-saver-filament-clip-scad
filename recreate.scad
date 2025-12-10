@@ -1,6 +1,9 @@
 // Recreated from model.stl
+translate([15, 11, 0]) rotate([0, 0, 45]) cube([2, 2, 15]);
 
-linear_extrude(height = 10.0, convexity = 10) {
+translate([14, 2.5, 0]) rotate([0, 0, 55]) cube([2, 2, 15]);
+
+linear_extrude(height = 15.0, convexity = 10) {
     polygon(points = [
         [0.000000, 8.634392],
         [0.067619, 8.106590],
