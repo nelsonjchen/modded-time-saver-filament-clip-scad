@@ -1,7 +1,12 @@
-// Recreated from model.stl
-translate([15, 11, 0]) rotate([0, 0, 45]) translate([1, 1, 0]) cylinder(d=2, h=15, $fn=50);
+module rounded_triangle_prism(h=15, r=1.5, rounding=0.5) {
+    linear_extrude(height=h)
+    offset(r=rounding, $fn=30)
+    circle(r=r-rounding, $fn=3);
+}
 
-translate([14, 2.5, 0]) rotate([0, 0, 55]) translate([1, 1, 0]) cylinder(d=2, h=15, $fn=50);
+translate([17, 11, 0]) rotate([0, 0, 90]) translate([1, 1, 0]) rounded_triangle_prism();
+
+translate([14, 2.5, 0]) rotate([0, 0, 50]) translate([1, 1, 0]) rounded_triangle_prism();
 
 linear_extrude(height = 15.0, convexity = 10) {
     polygon(points = [
