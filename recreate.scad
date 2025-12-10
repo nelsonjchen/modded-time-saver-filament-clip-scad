@@ -1,7 +1,7 @@
 // Recreated from model.stl
-translate([15, 11, 0]) rotate([0, 0, 45]) cube([2, 2, 15]);
+translate([15, 11, 0]) rotate([0, 0, 45]) translate([1, 1, 0]) cylinder(d=2, h=15, $fn=50);
 
-translate([14, 2.5, 0]) rotate([0, 0, 55]) cube([2, 2, 15]);
+translate([14, 2.5, 0]) rotate([0, 0, 55]) translate([1, 1, 0]) cylinder(d=2, h=15, $fn=50);
 
 linear_extrude(height = 15.0, convexity = 10) {
     polygon(points = [
