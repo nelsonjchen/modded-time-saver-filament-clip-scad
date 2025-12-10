@@ -1,12 +1,12 @@
-module rounded_triangle_prism(h=15, r=1.5, rounding=0.5) {
+module rounded_triangle_prism(h=15, r=1.5, rounding=0.25) {
     linear_extrude(height=h)
     offset(r=rounding, $fn=30)
     circle(r=r-rounding, $fn=3);
 }
 
-translate([17, 11, 0]) rotate([0, 0, 90]) translate([1, 1, 0]) rounded_triangle_prism();
+translate([17, 11.5, 0]) rotate([0, 0, 90]) translate([1, 1, 0]) rounded_triangle_prism();
 
-translate([14, 2.5, 0]) rotate([0, 0, 50]) translate([1, 1, 0]) rounded_triangle_prism();
+translate([14, 2.25, 0]) rotate([0, 0, 50]) translate([1, 1, 0]) rounded_triangle_prism();
 
 linear_extrude(height = 15.0, convexity = 10) {
     polygon(points = [
